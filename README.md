@@ -11,8 +11,7 @@
 ![LLM](https://img.shields.io/badge/LLM-open--weight%20pipelines-412991)
 ![DuckDB](https://img.shields.io/badge/DuckDB-analytics-FFF000?logo=duckdb&logoColor=black)
 ![HPC](https://img.shields.io/badge/HPC-SLURM%20cluster-326CE5)
-![License](https://img.shields.io/badge/Code-Apache--2.0-green)
-![Data](https://img.shields.io/badge/Data-CC--BY--4.0-blue)
+![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)
 
 ---
 
@@ -146,7 +145,7 @@ base, receipted kill-dossiers, and a prospective watchlist.
 - **Web demo:** dependency-free — vanilla HTML / CSS / JavaScript front end served by a Python
   standard-library server, serving the trained model faithfully to ~1e-16.
 - **Compute:** a SLURM HPC cluster for the heavy build and training jobs.
-- **Packaging & provenance:** Apache-2.0 code; CC-BY-4.0 data artifacts with SHA-256 manifests,
+- **Packaging & provenance:** All Rights Reserved (proprietary) with SHA-256 manifests,
   datasheets, and Croissant metadata.
 
 ## Status
